@@ -1,0 +1,121 @@
+{
+  "info": {
+    "_postman_id": "d5515146-499b-464c-9a01-215b8494ce0f",
+    "name": "Employee API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56245817",
+    "_collection_link": "https://go.postman.co/collection/56245817-d5515146-499b-464c-9a01-215b8494ce0f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Add Employee",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"id\": \"101\", \"name\": \"John\", \"department\": \"HR\", \"salary\": 50000 }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/employees",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/employees",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Employee by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/employees/101",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "employees",
+            "101"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Employee",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"name\": \"John K\", \"department\": \"Finance\", \"salary\": 60000 }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/employees/101",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "employees",
+            "101"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Employee",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"name\": \"John K\", \"department\": \"Finance\", \"salary\": 60000 }"
+        },
+        "url": {
+          "raw": "{{base_url}}/employees/101",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "employees",
+            "101"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

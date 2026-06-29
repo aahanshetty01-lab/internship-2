@@ -1,0 +1,14 @@
+[
+    {
+        "id": "103",
+        "name": "David",
+        "department": "Finance",
+        "salary": 60000
+    },
+    {
+        "id": "001",
+        "name": "daksh",
+        "department": "cs",
+        "salary": 2000000.0
+    }
+]
